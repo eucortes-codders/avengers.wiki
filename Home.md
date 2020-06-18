@@ -3,4 +3,4 @@
 este sitio se creo para aprender github
 
 ## instalación
-Instalación
+[Instalación](https://github.com/eucortes/avengers/wiki/Instalaci%C3%B3n)
